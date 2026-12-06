@@ -98,9 +98,9 @@
 | Preconditions | Browser developer tools are available. |
 | Steps | 1. Open the homepage. 2. Enable device emulation in developer tools. 3. Select a common mobile viewport. 4. Inspect the homepage, catalogue, and one product detail page. |
 | Expected result | Main content remains readable and usable; important content and navigation are not unintentionally clipped or overlapping. |
-| Actual result | At a responsive viewport of 508 × 1078, the homepage hero content and header were visible. The mobile navigation menu opened and displayed the public navigation links. Catalogue and product-detail layouts at this viewport have not yet been checked. |
-| Status | Not Run — partially inspected; remaining pages pending |
-| Evidence | Mobile homepage and expanded navigation screenshots supplied in chat on 06-Dec-2026. |
+| Actual result | At a responsive viewport of 404 × 1080, the catalogue displayed a single-column product card with its image, title, and price. The product detail page displayed the product image, title, price, description, specifications area, and a visible Add to Bag bar. No obvious horizontal overflow or overlapping content was visible in the supplied screenshots. The homepage and mobile menu were also inspected earlier at 508 × 1078. |
+| Status | Pass |
+| Evidence | Mobile homepage/menu screenshots at 508 × 1078 and catalogue/product screenshots at 404 × 1080 supplied in chat on 06-Dec-2026. |
 
 ### TC-MAN-008 — Check visible navigation links
 | Field | Details |
@@ -125,7 +125,7 @@ Initial execution record based on the three screenshots supplied on 06-Dec-2026.
 | TC-MAN-004 | 06-Dec-2026 | Product title, image, stock status, price, and description visible | Pass | Product detail screenshot |
 | TC-MAN-005 | 06-Dec-2026 | Browser Back returned to the catalogue | Pass | Catalogue after Back screenshot |
 | TC-MAN-006 | 06-Dec-2026 | Product detail page reloaded successfully after refresh | Pass | Refreshed product page screenshot |
-| TC-MAN-007 | Pending | Pending | Not Run | Pending |
+| TC-MAN-007 | 06-Dec-2026 | Mobile homepage/menu, catalogue and product detail layouts inspected at responsive viewports; no obvious clipping or overlap seen | Pass | Mobile screenshots (508 × 1078 and 404 × 1080) |
 | TC-MAN-008 | Pending | Pending | Not Run | Pending |
 
 ## 4. Notes and limitations
