@@ -76,9 +76,9 @@
 | Preconditions | A product detail page was opened from the catalogue. |
 | Steps | 1. Open a product from /catalog. 2. Use the browser Back button. |
 | Expected result | The browser returns to the previous catalogue view without an unexpected error. |
-| Actual result | Pending execution. |
-| Status | Not Run |
-| Evidence | Screenshot if navigation fails. |
+| Actual result | Browser Back returned to the catalogue page. The catalogue product listing was visible. |
+| Status | Pass |
+| Evidence | Screenshot supplied in chat on 06-Dec-2026 showing the catalogue after browser Back. |
 
 ### TC-MAN-006 — Refresh a product detail page
 | Field | Details |
@@ -87,9 +87,9 @@
 | Preconditions | A valid product detail URL is available from TC-MAN-003. |
 | Steps | 1. Copy the product detail URL. 2. Refresh the page. 3. If practical, open the copied URL in a new tab. |
 | Expected result | The same product detail page loads again, or the site displays a clear response if the product is no longer available. |
-| Actual result | Pending execution. |
-| Status | Not Run |
-| Evidence | Record the URL and capture any error page. |
+| Actual result | The product detail URL reloaded successfully and the same product information remained visible after refresh. |
+| Status | Pass |
+| Evidence | Screenshot supplied in chat on 06-Dec-2026 showing the refreshed product detail page. |
 
 ### TC-MAN-007 — Check layout at a mobile viewport
 | Field | Details |
@@ -123,8 +123,8 @@ Initial execution record based on the three screenshots supplied on 06-Dec-2026.
 | TC-MAN-002 | 06-Dec-2026 | Catalogue loaded and showed 47 results with filters and product cards | Pass | Catalogue screenshot |
 | TC-MAN-003 | 06-Dec-2026 | Selected product detail page opened correctly | Pass | Product detail screenshot |
 | TC-MAN-004 | 06-Dec-2026 | Product title, image, stock status, price, and description visible | Pass | Product detail screenshot |
-| TC-MAN-005 | Pending | Pending | Not Run | Pending |
-| TC-MAN-006 | Pending | Pending | Not Run | Pending |
+| TC-MAN-005 | 06-Dec-2026 | Browser Back returned to the catalogue | Pass | Catalogue after Back screenshot |
+| TC-MAN-006 | 06-Dec-2026 | Product detail page reloaded successfully after refresh | Pass | Refreshed product page screenshot |
 | TC-MAN-007 | Pending | Pending | Not Run | Pending |
 | TC-MAN-008 | Pending | Pending | Not Run | Pending |
 
