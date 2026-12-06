@@ -27,7 +27,7 @@ These are preliminary input classes based on the observed controls. The exact ac
 | Minimum greater than maximum | 200000–100000 | Invalid-range candidate | 0 results and empty-selection message observed; no explicit validation message shown. |
 | Minimum is zero | 0–200000 | Candidate valid class | 31 results observed. |
 | Negative minimum | -1–200000 | Not tested | Acceptance and expected behaviour unknown. |
-| Non-numeric input | abc–200000 | Not tested | Input control may restrict entry; verify manually. |
+| Non-numeric input | abc–200000 | Not applicable through normal keyboard entry | The minimum field uses a numeric spinner control and did not allow alphabetic characters to be entered. |
 | Decimal input | 100000.50–200000 | Not tested | Decimal handling and rounding are unknown. |
 
 ## 3. Boundary Value Analysis (BVA) — proposed tests
@@ -52,8 +52,9 @@ Do not mark these as passed until they have been executed. The exact minimum and
 | BVA-PRICE-05 | 200,000 | 200,000 | 1 | One product priced at PKR 200,000 was displayed. |
 | BVA-PRICE-06 | 200,001 | 200,000 | 0 | No products matched; an empty-selection message was displayed. |
 | BVA-PRICE-07 | 100,000.50 | 200,000 | 7 | Decimal value was accepted in the minimum field; seven products were displayed. |
+| ECP-PRICE-08 | abc | 200,000 | Not applicable | Numeric input control prevented alphabetic characters from being entered; invalid text cannot be submitted through normal keyboard input. |
 
-Evidence: screenshots supplied in chat on 06-Dec-2026.
+Evidence: screenshots supplied in chat on 06-Dec-2026, including the numeric input control rejecting alphabetic typing.
 
 ## 5. Important interpretation
 
@@ -64,7 +65,7 @@ Evidence: screenshots supplied in chat on 06-Dec-2026.
 - Equal minimum and maximum values returned one product at PKR 200,000, indicating the upper and lower bounds appear inclusive for this observed product.
 - A reversed range returned zero products rather than a visible validation message. Whether that is intended remains unconfirmed.
 - The decimal value 100,000.50 was accepted in the minimum field and returned seven results, matching the 100,000–200,000 whole-number range. This does not establish whether prices are compared at full decimal precision or rounded internally.
-- No test has yet established the permitted maximum price or how the application handles malformed non-numeric values.
+- The numeric spinner control prevents alphabetic characters from being entered through normal keyboard input. This is client-side input restriction evidence; it does not establish how the underlying application handles a manipulated request.
 
 ## 6. Next execution
 
