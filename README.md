@@ -29,6 +29,10 @@ Set `BASE_URL` to test another environment. Only test systems you own or are aut
 ## GitHub Actions
 Pushes, pull requests, and manual dispatch run the small read-only test suite. The HTML report is uploaded as a workflow artifact.
 
+## Evidence
+
+The manual testing screenshots are stored in the `docs/` folder. The numbered image files are the screenshots collected during the browser checks.
+
 ## Reporting
 Results are observations from a particular time and environment. A passing suite is not proof that the entire website is defect-free. Record genuine actual results and screenshots for the academic report; do not invent defects.
 
@@ -57,4 +61,4 @@ Software Testing & Quality Assurance — Fall 2026
 - [Test Execution Report](docs/test-execution-report.md)
 - [Quality Evaluation](docs/quality-evaluation.md)
 
-See the [GitHub Actions runs](../../actions) for automation history and downloadable HTML test reports.
+See the [latest successful GitHub Actions run](https://github.com/ArsalRashidChib/nafasat-qa/actions/runs/47703938990) for the workflow result and downloadable HTML report artifact.
