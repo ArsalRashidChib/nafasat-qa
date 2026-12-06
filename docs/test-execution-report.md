@@ -38,13 +38,13 @@ This report does not claim that the whole website is defect-free. The checks cov
 | Responsive layout | Mobile catalogue and product detail layouts inspected at 404 × 1080; homepage/menu inspected at 508 × 1078 | Pass for visible layout checks |
 | Additional navigation links | Planned test case TC-MAN-008 | Not Run |
 
-Individual evidence and test details are recorded in the linked documents in the repository. Screenshots were supplied in the test conversation on 06-Dec-2026; not every screenshot has been committed as a repository file.
+Individual evidence and test details are recorded in the linked documents in the repository. The numbered screenshots collected during the manual checks are committed in the repository under `docs/`.
 
 ## 3. Automated execution summary
 
 **Toolchain:** Python 3.12, Pytest, Requests, pytest-html, GitHub Actions  
 **Workflow:** `.github/workflows/tests.yml`  
-**Latest run:** [GitHub Actions run #37](https://github.com/ArsalRashidChib/nafasat-qa/actions/runs/47703068966)  
+**Latest run:** [GitHub Actions run #42](https://github.com/ArsalRashidChib/nafasat-qa/actions/runs/47703938990)  
 **Run conclusion:** Success  
 **HTML report artifact:** `nafasat-qa-report` (uploaded; expires 20-Dec-2026)
 
