@@ -37,19 +37,33 @@ Do not mark these as passed until they have been executed. The exact minimum and
 | Test ID | Minimum | Maximum | Purpose | Status |
 |---|---:|---:|---|---|
 | BVA-PRICE-01 | 0 | 200000 | Check zero as a lower-bound candidate | Observed: 31 results |
-| BVA-PRICE-02 | 1 | 200000 | Check just above zero | Not Run |
-| BVA-PRICE-03 | -1 | 200000 | Check just below zero | Not Run |
+| BVA-PRICE-02 | 1 | 200000 | Check just above zero | Observed: 31 results |
+| BVA-PRICE-03 | -1 | 200000 | Check just below zero | Observed: 31 results; negative value accepted in field |
 | BVA-PRICE-04 | 100000 | 200000 | Check a normal ordered range | Observed: 7 results |
-| BVA-PRICE-05 | 200000 | 200000 | Check equal boundaries | Not Run |
-| BVA-PRICE-06 | 200001 | 200000 | Check minimum just above maximum | Not Run |
+| BVA-PRICE-05 | 200000 | 200000 | Check equal boundaries | Observed: 1 result (PKR 200,000 product) |
+| BVA-PRICE-06 | 200001 | 200000 | Check minimum just above maximum | Observed: 0 results and empty-selection message |
 
-## 4. Important interpretation
+## 4. Additional observed results
+
+| Case | Minimum (PKR) | Maximum (PKR) | Observed result count | Observation |
+|---|---:|---:|---:|---|
+| BVA-PRICE-02 | 1 | 200,000 | 31 | Same result count as the 0–200,000 range. |
+| BVA-PRICE-03 | -1 | 200,000 | 31 | The number input accepted -1 and the catalogue displayed 31 results. |
+| BVA-PRICE-05 | 200,000 | 200,000 | 1 | One product priced at PKR 200,000 was displayed. |
+| BVA-PRICE-06 | 200,001 | 200,000 | 0 | No products matched; an empty-selection message was displayed. |
+
+Evidence: screenshots supplied in chat on 06-Dec-2026.
+
+## 5. Important interpretation
 
 - The screenshots establish the displayed result counts only; they do not establish the complete correctness of the underlying product filtering.
 - The 200,000–100,000 input produced zero results, but the interface did not visibly explain that the range was reversed. Confirm whether this is intended validation behaviour before logging a defect.
 - The 0–200,000 range returned 31 results, while blank fields returned 47. This is consistent with the price filter narrowing the catalogue, but product-by-product correctness has not been independently verified.
-- No test has yet established the permitted minimum or maximum price, or how the application handles negative, decimal, or malformed values.
+- The minimum field accepted -1 in the observed test, and the result count remained 31. This suggests the negative lower bound did not exclude additional products in this range; it does not prove that negative prices are supported as valid business input.
+- Equal minimum and maximum values returned one product at PKR 200,000, indicating the upper and lower bounds appear inclusive for this observed product.
+- A reversed range returned zero products rather than a visible validation message. Whether that is intended remains unconfirmed.
+- No test has yet established the permitted maximum price or how the application handles decimal or malformed values.
 
-## 5. Next execution
+## 6. Next execution
 
 Run the remaining exploratory cases in section 3, one at a time, and record the exact result count or validation message. Clear filters between cases to avoid carrying state from a previous test.
