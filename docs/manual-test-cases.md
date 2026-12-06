@@ -98,9 +98,9 @@
 | Preconditions | Browser developer tools are available. |
 | Steps | 1. Open the homepage. 2. Enable device emulation in developer tools. 3. Select a common mobile viewport. 4. Inspect the homepage, catalogue, and one product detail page. |
 | Expected result | Main content remains readable and usable; important content and navigation are not unintentionally clipped or overlapping. |
-| Actual result | Pending execution. |
-| Status | Not Run |
-| Evidence | Capture screenshots at the selected viewport size. |
+| Actual result | At a responsive viewport of 508 × 1078, the homepage hero content and header were visible. The mobile navigation menu opened and displayed the public navigation links. Catalogue and product-detail layouts at this viewport have not yet been checked. |
+| Status | Not Run — partially inspected; remaining pages pending |
+| Evidence | Mobile homepage and expanded navigation screenshots supplied in chat on 06-Dec-2026. |
 
 ### TC-MAN-008 — Check visible navigation links
 | Field | Details |
