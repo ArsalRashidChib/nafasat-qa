@@ -19,7 +19,7 @@
 | Empty search | Empty field | Not Run |
 | Mixed-case keyword | `sofa` / `SOFA` | Tested: lowercase `sofa` returned 11 results, matching `Sofa` |
 | Partial keyword | Sof | Not Run |
-| Whitespace around keyword | ` Sofa ` | Not Run |
+| Whitespace around keyword | ` Sofa ` | Tested: 9 results displayed; differs from 11 for `Sofa` |
 | Special characters / numeric query | `@@@` / `12345` | Not Run |
 
 | SEARCH-08 | xyz123 | 0 | Catalogue displayed “Showing 0 results” and the message “No pieces match your current selection.” | Pass |
@@ -36,7 +36,7 @@ Search is a text field, so useful boundary and robustness checks include empty i
 | SEARCH-03 | `S` | One-character query | Not Run |
 | SEARCH-04 | `Sof` | Partial keyword | Pass: 11 results |
 | SEARCH-05 | `Sofa` | Known matching keyword | Pass: 11 results |
-| SEARCH-06 | ` Sofa ` | Leading/trailing whitespace handling | Not Run |
+| SEARCH-06 | ` Sofa ` | Leading/trailing whitespace handling | Observation: 9 results; behaviour needs retest to confirm exact input and whether spaces were retained |
 | SEARCH-07 | `@@@` | Special-character handling / no-match behaviour | Not Run |
 
 ## 4. Interpretation
@@ -45,10 +45,10 @@ Search is a text field, so useful boundary and robustness checks include empty i
 - Only the visible products were checked for relevance; all 11 results were not individually inspected.
 - Lowercase `sofa` returned the same 11 results as title-case `Sofa`, supporting case-insensitive matching for this query. Other case variations have not been tested.
 - The partial keyword `Sof` returned the same 11 results as `Sofa`, supporting partial-keyword matching for this query.
-- Whitespace trimming and empty input behaviour remain unknown.
+- The whitespace test screenshot displayed 9 results, compared with 11 for `Sofa`. The visible field appears to show `sofa`, so the screenshot does not conclusively prove that leading/trailing spaces were retained or trimmed. Repeat with a clearly entered value containing spaces (for example, paste ` Sofa `) and capture the field before concluding.
 - Searching for `xyz123` returned zero results and displayed a clear empty-state message. This is the observed expected-style behaviour for a query with no matching products.
 - No defect is identified from this single successful search observation.
 
 ## 5. Evidence
 
-Screenshots supplied in chat on 06-Dec-2026 showing `Sofa`, `sofa`, and partial `Sof` searches each returning 11 results, and `xyz123` returning zero results with an empty-state message.
+Screenshots supplied in chat on 06-Dec-2026 showing `Sofa`, `sofa`, and partial `Sof` searches each returning 11 results, `xyz123` returning zero results with an empty-state message, and a whitespace-input attempt displaying 9 results.
