@@ -18,9 +18,9 @@ The supplied screenshot shows:
 
 ## Result
 
-**Pass — full-screen image viewer is displayed.**
+**Pass — full-screen image viewer opens and the close control returns to the product details page.**
 
-The screenshot confirms the viewer is open on the second of two images and that close and navigation controls are visible. It does not by itself confirm that the close control or either navigation arrow was clicked successfully.
+The screenshot confirms the viewer is open on the second of two images and that close and navigation controls are visible. The user also confirmed that clicking the close (X) control returns to the product details page.
 
 ## Evidence
 
