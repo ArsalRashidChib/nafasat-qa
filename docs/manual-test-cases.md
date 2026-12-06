@@ -1,0 +1,136 @@
+# Manual Test Cases — Nafasat
+
+**Project:** Nafasat e-commerce website  
+**Course:** Software Testing & Quality Assurance — Fall 2026  
+**Prepared by:** Arsal Rashid Chib and Waqar Mumtaz  
+**Target:** https://www.nafasat.co  
+**Document status:** Test cases designed; execution pending
+
+> Important: The expected results below are proposed checks. Record actual results only after executing each case on the website. Do not mark a case Passed or Failed before testing it.
+
+## 1. Execution instructions
+
+1. Open the target website in a browser.
+2. Execute each case in the order listed, unless its preconditions say otherwise.
+3. Record the date, browser, and any relevant test data.
+4. Compare the observed behaviour with the expected result.
+5. Set the status to Pass, Fail, Blocked, or Not Run.
+6. For a failure, capture a screenshot and record reproducible steps in the defect log.
+
+### Status definitions
+- **Not Run:** The test has not been executed.
+- **Pass:** Actual behaviour matches the expected result.
+- **Fail:** Actual behaviour does not match the expected result.
+- **Blocked:** The test could not be completed because of an external dependency or unavailable feature.
+
+## 2. Manual test cases
+
+### TC-MAN-001 — Open homepage
+| Field | Details |
+|---|---|
+| Objective | Verify that the public homepage can be opened. |
+| Preconditions | Internet connection and a supported browser. |
+| Steps | 1. Open a new browser tab. 2. Enter https://www.nafasat.co. 3. Press Enter. |
+| Expected result | The browser loads the Nafasat homepage without a browser error. |
+| Actual result | Pending execution. |
+| Status | Not Run |
+| Evidence | Screenshot to be attached after execution. |
+
+### TC-MAN-002 — Navigate to catalogue
+| Field | Details |
+|---|---|
+| Objective | Verify that a visitor can access the product catalogue. |
+| Preconditions | Homepage is accessible. |
+| Steps | 1. Open the homepage. 2. Locate the catalogue navigation option or open https://www.nafasat.co/catalog. 3. Open the catalogue. |
+| Expected result | The catalogue page opens and presents its available content, or an appropriate empty state if no items are available. |
+| Actual result | Pending execution. |
+| Status | Not Run |
+| Evidence | Screenshot to be attached after execution. |
+
+### TC-MAN-003 — Open a product from the catalogue
+| Field | Details |
+|---|---|
+| Objective | Verify that a visitor can open a product from the catalogue. |
+| Preconditions | Catalogue is accessible and at least one product is displayed. |
+| Steps | 1. Open /catalog. 2. Select any visible product. 3. Wait for the product page to load. |
+| Expected result | The selected product detail page opens and corresponds to the product selected. |
+| Actual result | Pending execution. |
+| Status | Not Run |
+| Evidence | Record the selected product and capture the catalogue and detail page. |
+
+### TC-MAN-004 — Verify product information
+| Field | Details |
+|---|---|
+| Objective | Check that the product detail page presents its available product information. |
+| Preconditions | A product detail page can be opened. |
+| Steps | 1. Open a product from the catalogue. 2. Inspect the title, images, price, description, and other information displayed. 3. Note missing or inconsistent information. |
+| Expected result | Product information that the page is designed to display is visible and associated with the selected product. Optional fields are not assumed to exist for every product. |
+| Actual result | Pending execution. |
+| Status | Not Run |
+| Evidence | Screenshot of the product detail page. |
+
+### TC-MAN-005 — Navigate back from product detail
+| Field | Details |
+|---|---|
+| Objective | Verify that a visitor can return from a product page to the catalogue. |
+| Preconditions | A product detail page was opened from the catalogue. |
+| Steps | 1. Open a product from /catalog. 2. Use the browser Back button. |
+| Expected result | The browser returns to the previous catalogue view without an unexpected error. |
+| Actual result | Pending execution. |
+| Status | Not Run |
+| Evidence | Screenshot if navigation fails. |
+
+### TC-MAN-006 — Refresh a product detail page
+| Field | Details |
+|---|---|
+| Objective | Check whether a product detail URL can be loaded again directly. |
+| Preconditions | A valid product detail URL is available from TC-MAN-003. |
+| Steps | 1. Copy the product detail URL. 2. Refresh the page. 3. If practical, open the copied URL in a new tab. |
+| Expected result | The same product detail page loads again, or the site displays a clear response if the product is no longer available. |
+| Actual result | Pending execution. |
+| Status | Not Run |
+| Evidence | Record the URL and capture any error page. |
+
+### TC-MAN-007 — Check layout at a mobile viewport
+| Field | Details |
+|---|---|
+| Objective | Observe whether key public pages remain usable at a narrow screen width. |
+| Preconditions | Browser developer tools are available. |
+| Steps | 1. Open the homepage. 2. Enable device emulation in developer tools. 3. Select a common mobile viewport. 4. Inspect the homepage, catalogue, and one product detail page. |
+| Expected result | Main content remains readable and usable; important content and navigation are not unintentionally clipped or overlapping. |
+| Actual result | Pending execution. |
+| Status | Not Run |
+| Evidence | Capture screenshots at the selected viewport size. |
+
+### TC-MAN-008 — Check visible navigation links
+| Field | Details |
+|---|---|
+| Objective | Verify that visible public navigation links respond correctly. |
+| Preconditions | Homepage is accessible. |
+| Steps | 1. Open the homepage. 2. Identify visible public navigation links. 3. Open each selected link. 4. Record its destination and result. |
+| Expected result | Each tested link navigates to its intended public destination or provides a clear response if unavailable. |
+| Actual result | Pending execution. |
+| Status | Not Run |
+| Evidence | Record the link label, destination URL, and screenshot for failures. |
+
+## 3. Execution record
+
+Complete this table after running the cases.
+
+| Test Case ID | Execution date | Actual result | Status | Evidence reference |
+|---|---|---|---|---|
+| TC-MAN-001 | Pending | Pending | Not Run | Pending |
+| TC-MAN-002 | Pending | Pending | Not Run | Pending |
+| TC-MAN-003 | Pending | Pending | Not Run | Pending |
+| TC-MAN-004 | Pending | Pending | Not Run | Pending |
+| TC-MAN-005 | Pending | Pending | Not Run | Pending |
+| TC-MAN-006 | Pending | Pending | Not Run | Pending |
+| TC-MAN-007 | Pending | Pending | Not Run | Pending |
+| TC-MAN-008 | Pending | Pending | Not Run | Pending |
+
+## 4. Notes and limitations
+
+- These cases cover basic public browsing only; they are not a complete test of every Nafasat feature.
+- Product-specific checks require at least one product to be visible and accessible at execution time.
+- Checkout, payments, account authentication, administrative actions, and operations that change production data are intentionally excluded from this live-site manual test set.
+- If actual behaviour differs from an expected result, verify the intended requirement before classifying it as a defect.
