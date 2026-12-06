@@ -17,12 +17,13 @@
 | Matching product keyword | Sofa | Tested: 11 results displayed |
 | Keyword with no matching products | `xyz123` | Tested: 0 results; empty-state message displayed |
 | Empty search | Empty field | Not Run |
-| Mixed-case keyword | sofa / SOFA | Not Run |
+| Mixed-case keyword | `sofa` / `SOFA` | Tested: lowercase `sofa` returned 11 results, matching `Sofa` |
 | Partial keyword | Sof | Not Run |
 | Whitespace around keyword | ` Sofa ` | Not Run |
 | Special characters / numeric query | `@@@` / `12345` | Not Run |
 
 | SEARCH-08 | xyz123 | 0 | Catalogue displayed “Showing 0 results” and the message “No pieces match your current selection.” | Pass |
+| SEARCH-09 | `sofa` | 11 | Lowercase query returned 11 results, same count as title-case `Sofa`. Visible product names were sofa-related. | Pass (case-insensitivity supported by this comparison) |
 
 ## 3. Preliminary BVA / robustness probes
 
@@ -41,10 +42,11 @@ Search is a text field, so useful boundary and robustness checks include empty i
 
 - The screenshot supports that searching for `Sofa` displays 11 results and that the visible examples are sofa products.
 - Only the visible products were checked for relevance; all 11 results were not individually inspected.
-- Case sensitivity, partial matching, whitespace trimming, and empty input behaviour remain unknown.
+- Lowercase `sofa` returned the same 11 results as title-case `Sofa`, supporting case-insensitive matching for this query. Other case variations have not been tested.
+- Partial matching, whitespace trimming, and empty input behaviour remain unknown.
 - Searching for `xyz123` returned zero results and displayed a clear empty-state message. This is the observed expected-style behaviour for a query with no matching products.
 - No defect is identified from this single successful search observation.
 
 ## 5. Evidence
 
-Screenshots supplied in chat on 06-Dec-2026 showing the `Sofa` search with 11 results and the `xyz123` search with zero results and an empty-state message.
+Screenshots supplied in chat on 06-Dec-2026 showing `Sofa` and lowercase `sofa` searches each returning 11 results, and `xyz123` returning zero results with an empty-state message.
