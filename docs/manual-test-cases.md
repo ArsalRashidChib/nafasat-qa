@@ -4,7 +4,7 @@
 **Course:** Software Testing & Quality Assurance — Fall 2026  
 **Prepared by:** Arsal Rashid Chib and Waqar Mumtaz  
 **Target:** https://www.nafasat.co  
-**Document status:** Test cases designed; execution pending
+**Document status:** Initial execution recorded for TC-MAN-001 to TC-MAN-004
 
 > Important: The expected results below are proposed checks. Record actual results only after executing each case on the website. Do not mark a case Passed or Failed before testing it.
 
@@ -32,9 +32,9 @@
 | Preconditions | Internet connection and a supported browser. |
 | Steps | 1. Open a new browser tab. 2. Enter https://www.nafasat.co. 3. Press Enter. |
 | Expected result | The browser loads the Nafasat homepage without a browser error. |
-| Actual result | Pending execution. |
-| Status | Not Run |
-| Evidence | Screenshot to be attached after execution. |
+| Actual result | Homepage loaded and displayed the Nafasat hero section and public navigation. |
+| Status | Pass |
+| Evidence | Homepage screenshot supplied in chat on 06-Dec-2026. |
 
 ### TC-MAN-002 — Navigate to catalogue
 | Field | Details |
@@ -43,9 +43,9 @@
 | Preconditions | Homepage is accessible. |
 | Steps | 1. Open the homepage. 2. Locate the catalogue navigation option or open https://www.nafasat.co/catalog. 3. Open the catalogue. |
 | Expected result | The catalogue page opens and presents its available content, or an appropriate empty state if no items are available. |
-| Actual result | Pending execution. |
-| Status | Not Run |
-| Evidence | Screenshot to be attached after execution. |
+| Actual result | Catalogue opened and displayed 47 results, category filters, price fields, stock filters, product cards, and prices. |
+| Status | Pass |
+| Evidence | Catalogue screenshot supplied in chat on 06-Dec-2026. |
 
 ### TC-MAN-003 — Open a product from the catalogue
 | Field | Details |
@@ -54,9 +54,9 @@
 | Preconditions | Catalogue is accessible and at least one product is displayed. |
 | Steps | 1. Open /catalog. 2. Select any visible product. 3. Wait for the product page to load. |
 | Expected result | The selected product detail page opens and corresponds to the product selected. |
-| Actual result | Pending execution. |
-| Status | Not Run |
-| Evidence | Record the selected product and capture the catalogue and detail page. |
+| Actual result | The selected product detail page opened for “The Serenade Lounge Sofa Set” and matched the selected product. |
+| Status | Pass |
+| Evidence | Product detail screenshot supplied in chat on 06-Dec-2026; URL contains the product slug and identifier. |
 
 ### TC-MAN-004 — Verify product information
 | Field | Details |
@@ -65,9 +65,9 @@
 | Preconditions | A product detail page can be opened. |
 | Steps | 1. Open a product from the catalogue. 2. Inspect the title, images, price, description, and other information displayed. 3. Note missing or inconsistent information. |
 | Expected result | Product information that the page is designed to display is visible and associated with the selected product. Optional fields are not assumed to exist for every product. |
-| Actual result | Pending execution. |
-| Status | Not Run |
-| Evidence | Screenshot of the product detail page. |
+| Actual result | The product page displayed its title, main image, in-stock label, price (PKR 390,000), description, and included-item details. |
+| Status | Pass |
+| Evidence | Product detail screenshot supplied in chat on 06-Dec-2026. |
 
 ### TC-MAN-005 — Navigate back from product detail
 | Field | Details |
@@ -115,14 +115,14 @@
 
 ## 3. Execution record
 
-Complete this table after running the cases.
+Initial execution record based on the three screenshots supplied on 06-Dec-2026. Cases not evidenced remain Not Run.
 
 | Test Case ID | Execution date | Actual result | Status | Evidence reference |
 |---|---|---|---|---|
-| TC-MAN-001 | Pending | Pending | Not Run | Pending |
-| TC-MAN-002 | Pending | Pending | Not Run | Pending |
-| TC-MAN-003 | Pending | Pending | Not Run | Pending |
-| TC-MAN-004 | Pending | Pending | Not Run | Pending |
+| TC-MAN-001 | 06-Dec-2026 | Homepage loaded and hero/navigation visible | Pass | Homepage screenshot |
+| TC-MAN-002 | 06-Dec-2026 | Catalogue loaded and showed 47 results with filters and product cards | Pass | Catalogue screenshot |
+| TC-MAN-003 | 06-Dec-2026 | Selected product detail page opened correctly | Pass | Product detail screenshot |
+| TC-MAN-004 | 06-Dec-2026 | Product title, image, stock status, price, and description visible | Pass | Product detail screenshot |
 | TC-MAN-005 | Pending | Pending | Not Run | Pending |
 | TC-MAN-006 | Pending | Pending | Not Run | Pending |
 | TC-MAN-007 | Pending | Pending | Not Run | Pending |
