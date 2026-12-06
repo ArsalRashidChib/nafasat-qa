@@ -15,12 +15,14 @@
 | Equivalence class | Example | Status |
 |---|---|---|
 | Matching product keyword | Sofa | Tested: 11 results displayed |
-| Keyword with no matching products | Not yet selected | Not Run |
+| Keyword with no matching products | `xyz123` | Tested: 0 results; empty-state message displayed |
 | Empty search | Empty field | Not Run |
 | Mixed-case keyword | sofa / SOFA | Not Run |
 | Partial keyword | Sof | Not Run |
 | Whitespace around keyword | ` Sofa ` | Not Run |
 | Special characters / numeric query | `@@@` / `12345` | Not Run |
+
+| SEARCH-08 | xyz123 | 0 | Catalogue displayed “Showing 0 results” and the message “No pieces match your current selection.” | Pass |
 
 ## 3. Preliminary BVA / robustness probes
 
@@ -39,9 +41,10 @@ Search is a text field, so useful boundary and robustness checks include empty i
 
 - The screenshot supports that searching for `Sofa` displays 11 results and that the visible examples are sofa products.
 - Only the visible products were checked for relevance; all 11 results were not individually inspected.
-- Case sensitivity, partial matching, whitespace trimming, empty input behaviour, and no-match behaviour remain unknown.
+- Case sensitivity, partial matching, whitespace trimming, and empty input behaviour remain unknown.
+- Searching for `xyz123` returned zero results and displayed a clear empty-state message. This is the observed expected-style behaviour for a query with no matching products.
 - No defect is identified from this single successful search observation.
 
 ## 5. Evidence
 
-Screenshot supplied in chat on 06-Dec-2026 showing the search field containing `Sofa`, the count `Showing 11 results`, and visible sofa product cards.
+Screenshots supplied in chat on 06-Dec-2026 showing the `Sofa` search with 11 results and the `xyz123` search with zero results and an empty-state message.
