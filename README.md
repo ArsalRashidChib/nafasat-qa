@@ -37,3 +37,24 @@ Results are observations from a particular time and environment. A passing suite
 - Waqar Mumtaz
 
 Software Testing & Quality Assurance — Fall 2026
+
+
+## Project documentation
+
+- [Software Test Plan](docs/test-plan.md)
+- [Manual Test Cases and Execution Record](docs/manual-test-cases.md)
+- [ECP and BVA — Category Filters](docs/ecp-bva-category-filter.md)
+- [ECP and BVA — Price Filters](docs/ecp-bva-price-filters.md)
+- [Stock and Promotional Filters](docs/status-filters.md)
+- [Combined Filter Tests](docs/combined-filters.md)
+- [Search and Category Test](docs/search-category-filter.md)
+- [Clear All Filters Test](docs/clear-all-filters.md)
+- [Product Discover Navigation](docs/product-discover-navigation.md)
+- [Product Image Gallery](docs/product-image-gallery.md)
+- [Product Image Zoom](docs/product-image-zoom.md)
+- [API, Performance and Security Notes](docs/api-performance-security.md)
+- [Defect Log](docs/defect-log.md)
+- [Test Execution Report](docs/test-execution-report.md)
+- [Quality Evaluation](docs/quality-evaluation.md)
+
+See the [GitHub Actions runs](../../actions) for automation history and downloadable HTML test reports.
