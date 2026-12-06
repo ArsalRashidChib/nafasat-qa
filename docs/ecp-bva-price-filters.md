@@ -51,6 +51,7 @@ Do not mark these as passed until they have been executed. The exact minimum and
 | BVA-PRICE-03 | -1 | 200,000 | 31 | The number input accepted -1 and the catalogue displayed 31 results. |
 | BVA-PRICE-05 | 200,000 | 200,000 | 1 | One product priced at PKR 200,000 was displayed. |
 | BVA-PRICE-06 | 200,001 | 200,000 | 0 | No products matched; an empty-selection message was displayed. |
+| BVA-PRICE-07 | 100,000.50 | 200,000 | 7 | Decimal value was accepted in the minimum field; seven products were displayed. |
 
 Evidence: screenshots supplied in chat on 06-Dec-2026.
 
@@ -62,7 +63,8 @@ Evidence: screenshots supplied in chat on 06-Dec-2026.
 - The minimum field accepted -1 in the observed test, and the result count remained 31. This suggests the negative lower bound did not exclude additional products in this range; it does not prove that negative prices are supported as valid business input.
 - Equal minimum and maximum values returned one product at PKR 200,000, indicating the upper and lower bounds appear inclusive for this observed product.
 - A reversed range returned zero products rather than a visible validation message. Whether that is intended remains unconfirmed.
-- No test has yet established the permitted maximum price or how the application handles decimal or malformed values.
+- The decimal value 100,000.50 was accepted in the minimum field and returned seven results, matching the 100,000–200,000 whole-number range. This does not establish whether prices are compared at full decimal precision or rounded internally.
+- No test has yet established the permitted maximum price or how the application handles malformed non-numeric values.
 
 ## 6. Next execution
 
